@@ -1,0 +1,7 @@
+{
+        "cpus": 2,
+        "ram_mib": 2048,
+        "kernel_path": "/linux/vmlinux",
+        "kernel_format": 1,
+        "kernel_cmdline": "init=/init.krun reboot=k panic=-1 panic_print=0 debug loglevel=8 console=hvc0 rootfstype=virtiofs rw quiet no-kvmapf"
+}
